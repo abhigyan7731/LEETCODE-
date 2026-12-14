@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/abhigyan7731/LEETCODE-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/abhigyan7731/LEETCODE-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/abhigyan7731/LEETCODE-/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/abhigyan7731/LEETCODE-/tree/master/0268-missing-number) |
 | [0409-longest-palindrome](https://github.com/abhigyan7731/LEETCODE-/tree/master/0409-longest-palindrome) |
 | [0763-partition-labels](https://github.com/abhigyan7731/LEETCODE-/tree/master/0763-partition-labels) |
 | [1096-brace-expansion-ii](https://github.com/abhigyan7731/LEETCODE-/tree/master/1096-brace-expansion-ii) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/abhigyan7731/LEETCODE-/tree/master/0204-count-primes) |
 | [0233-number-of-digit-one](https://github.com/abhigyan7731/LEETCODE-/tree/master/0233-number-of-digit-one) |
 | [0258-add-digits](https://github.com/abhigyan7731/LEETCODE-/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/abhigyan7731/LEETCODE-/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/abhigyan7731/LEETCODE-/tree/master/0279-perfect-squares) |
 | [0486-predict-the-winner](https://github.com/abhigyan7731/LEETCODE-/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/abhigyan7731/LEETCODE-/tree/master/0509-fibonacci-number) |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/abhigyan7731/LEETCODE-/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/abhigyan7731/LEETCODE-/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/abhigyan7731/LEETCODE-/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/abhigyan7731/LEETCODE-/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/abhigyan7731/LEETCODE-/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/abhigyan7731/LEETCODE-/tree/master/0300-longest-increasing-subsequence) |
 | [0318-maximum-product-of-word-lengths](https://github.com/abhigyan7731/LEETCODE-/tree/master/0318-maximum-product-of-word-lengths) |
@@ -391,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/abhigyan7731/LEETCODE-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/abhigyan7731/LEETCODE-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/abhigyan7731/LEETCODE-/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/abhigyan7731/LEETCODE-/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/abhigyan7731/LEETCODE-/tree/master/0455-assign-cookies) |
 | [0611-valid-triangle-number](https://github.com/abhigyan7731/LEETCODE-/tree/master/0611-valid-triangle-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/abhigyan7731/LEETCODE-/tree/master/0628-maximum-product-of-three-numbers) |
@@ -427,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/abhigyan7731/LEETCODE-/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/abhigyan7731/LEETCODE-/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/abhigyan7731/LEETCODE-/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/abhigyan7731/LEETCODE-/tree/master/0300-longest-increasing-subsequence) |
 | [0540-single-element-in-a-sorted-array](https://github.com/abhigyan7731/LEETCODE-/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/abhigyan7731/LEETCODE-/tree/master/0611-valid-triangle-number) |
@@ -446,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/abhigyan7731/LEETCODE-/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/abhigyan7731/LEETCODE-/tree/master/0137-single-number-ii) |
+| [0268-missing-number](https://github.com/abhigyan7731/LEETCODE-/tree/master/0268-missing-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/abhigyan7731/LEETCODE-/tree/master/0318-maximum-product-of-word-lengths) |
 | [0476-number-complement](https://github.com/abhigyan7731/LEETCODE-/tree/master/0476-number-complement) |
 | [1386-cinema-seat-allocation](https://github.com/abhigyan7731/LEETCODE-/tree/master/1386-cinema-seat-allocation) |
